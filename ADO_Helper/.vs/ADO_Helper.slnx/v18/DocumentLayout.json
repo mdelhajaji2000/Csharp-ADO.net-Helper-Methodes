@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|c:\\users\\mdelh\\onedrive\\desktop\\gitpublishing\\projects\\task manager\\tasks-manager\\ado_helper\\db\\sqldb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|solutionrelative:db\\sqldb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|c:\\users\\mdelh\\onedrive\\desktop\\gitpublishing\\projects\\task manager\\tasks-manager\\ado_helper\\exceptions\\dbaccessexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|solutionrelative:exceptions\\dbaccessexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|c:\\users\\mdelh\\onedrive\\desktop\\gitpublishing\\projects\\task manager\\tasks-manager\\ado_helper\\parameters\\sqlparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|solutionrelative:parameters\\sqlparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|c:\\users\\mdelh\\onedrive\\desktop\\gitpublishing\\projects\\task manager\\tasks-manager\\ado_helper\\db\\sqldbtransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD709AEE-54C4-47CC-B7F7-44087514C12C}|ADO_Helper.csproj|solutionrelative:db\\sqldbtransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SqlParameters.cs",
+              "DocumentMoniker": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Parameters\\SqlParameters.cs",
+              "RelativeDocumentMoniker": "Parameters\\SqlParameters.cs",
+              "ToolTip": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Parameters\\SqlParameters.cs",
+              "RelativeToolTip": "Parameters\\SqlParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T01:13:09.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbAccessExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Exceptions\\DbAccessExceptions.cs",
+              "RelativeDocumentMoniker": "Exceptions\\DbAccessExceptions.cs",
+              "ToolTip": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Exceptions\\DbAccessExceptions.cs",
+              "RelativeToolTip": "Exceptions\\DbAccessExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T01:12:55.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SqlDb.cs",
+              "DocumentMoniker": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Db\\SqlDb.cs",
+              "RelativeDocumentMoniker": "Db\\SqlDb.cs",
+              "ToolTip": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Db\\SqlDb.cs",
+              "RelativeToolTip": "Db\\SqlDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T01:12:17.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SqlDbTransactions.cs",
+              "DocumentMoniker": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Db\\SqlDbTransactions.cs",
+              "RelativeDocumentMoniker": "Db\\SqlDbTransactions.cs",
+              "ToolTip": "C:\\Users\\mdelh\\OneDrive\\Desktop\\Gitpublishing\\projects\\Task Manager\\tasks-manager\\ADO_Helper\\Db\\SqlDbTransactions.cs",
+              "RelativeToolTip": "Db\\SqlDbTransactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T01:12:40.706Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 295,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
